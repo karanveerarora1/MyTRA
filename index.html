@@ -4,93 +4,71 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-<!-- Primary SEO -->
-<title>MYTRA — For Those Who Intend to Be Great · Sleep, Focus &amp; Habit Telemetry</title>
-<meta name="description" content="MYTRA turns your daily behaviour into personal telemetry. Track sleep, focus, habits, energy and caffeine, and see the patterns that connect them. Free and private.">
-<link rel="canonical" href="https://YOUR-DOMAIN.com/">
+<title>MYTRA V4 — The calculator that already knows chemistry</title>
+<meta name="description" content="MYTRA V4 is a free graphing calculator that already knows chemistry. Type 36 g H2O to mol and get 1.998 mol, with the right significant figures, the molar mass it used and every step explained. Works offline.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#07090B">
+<meta name="theme-color" content="#0B0F17">
 <meta name="color-scheme" content="dark">
 
-<!-- Open Graph / social sharing -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="MYTRA">
-<meta property="og:title" content="MYTRA — For those who intend to be great">
-<meta property="og:description" content="Built for athletes, founders, students, creators and engineers. Personal telemetry for sleep, focus, habits and energy, measured against your own baseline.">
-<meta property="og:url" content="https://YOUR-DOMAIN.com/">
-<meta property="og:image" content="https://YOUR-DOMAIN.com/assets/img/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="MYTRA V4">
+<meta property="og:title" content="MYTRA V4 — Just type chemistry">
+<meta property="og:description" content="A graphing calculator that already knows chemistry: moles, reactions, solutions, units and significant figures, with the working shown.">
 <meta property="og:locale" content="en_GB">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MYTRA — For those who intend to be great">
-<meta name="twitter:description" content="Personal telemetry for sleep, focus, habits, energy and caffeine.">
-<meta name="twitter:image" content="https://YOUR-DOMAIN.com/assets/img/og-image.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MYTRA V4 — Just type chemistry">
+<meta name="twitter:description" content="A graphing calculator that already knows chemistry.">
 
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@300;500;600;700&family=Saira+Condensed:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/css/base.css">
-<link rel="stylesheet" href="assets/css/site.css">
-<link rel="stylesheet" href="assets/css/hero.css">
-<link rel="stylesheet" href="assets/css/facade.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@300;500;600;700&family=Saira+Condensed:wght@700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <script>
-  /* before first paint: mark JS present, and show the boot gate once per session */
+  /* before first paint: an old share link (#s=...) belongs to the calculator, so send it there */
   (function () {
+    if (location.hash.indexOf("#s=") === 0) { location.replace("app/" + location.hash); return; }
+    /* mark JS present, and show the boot gate once per session */
     var d = document.documentElement; d.classList.add("js");
     try {
-      if (!sessionStorage.getItem("mytra:boot") && !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) d.classList.add("xh-booting");
+      if (!sessionStorage.getItem("mytra-v4:boot") && !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) d.classList.add("xh-booting");
     } catch (e) {}
   })();
 </script>
 
-<!-- Structured data -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://YOUR-DOMAIN.com/#website",
-      "url": "https://YOUR-DOMAIN.com/",
-      "name": "MYTRA",
-      "alternateName": "My Therapeutic Resource Assistant",
-      "inLanguage": "en"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://YOUR-DOMAIN.com/#app",
-      "name": "MYTRA",
-      "alternateName": "My Therapeutic Resource Assistant",
-      "description": "Personal telemetry for sleep, focus, habits, energy and caffeine. MYTRA reports against your own baseline and surfaces patterns in your own logged data.",
-      "applicationCategory": "LifestyleApplication",
-      "operatingSystem": "Any (web browser)",
-      "url": "https://YOUR-DOMAIN.com/",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "featureList": [
-        "Mission control dashboard with a 24-hour timeline",
-        "Focus timer with free-run and Pomodoro modes",
-        "Sleep duration and bedtime consistency tracking",
-        "Caffeine ledger with per-teaspoon dose calculation",
-        "Correlation-based pattern detection with confidence tiers",
-        "Weekly system report",
-        "JSON export and one-step data deletion"
-      ]
-    }
+  "@type": "SoftwareApplication",
+  "name": "MYTRA V4",
+  "description": "A graphing calculator that already knows chemistry: molar masses, units, significant figures, balancing, solutions, gas laws and graphs, with each step explained.",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any (web browser)",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Molar masses for all 118 elements",
+    "Significant figures handled automatically",
+    "Balances chemical equations",
+    "Unit conversion and checking",
+    "Graphs with sliders and tracing",
+    "Step-by-step explanations",
+    "Works offline"
   ]
 }
 </script>
-</head>
+  <script type="module" crossorigin src="/assets/home-f_JipcNS.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="stylesheet" crossorigin href="/assets/home-B44L5uem.css">
+<link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
 <body class="home">
+<div class="wip" role="note"><strong>UNDER CONSTRUCTION: this website is still being built. It is not the final version yet.</strong></div>
 <div class="xh-boot" id="xh-boot" aria-hidden="true">
   <div class="xh-gantry">
-    <p class="xh-boot-m">MY<span>TRA</span></p>
+    <p class="xh-boot-m">MY<span>TRA</span> V4</p>
     <div class="xh-cal" id="xh-cal">
       <div class="pod"></div><div class="pod"></div><div class="pod"></div><div class="pod"></div><div class="pod"></div>
     </div>
-    <p class="xh-boot-l" id="xh-boot-l">Calibrating</p>
+    <p class="xh-boot-l" id="xh-boot-l">Weighing atoms</p>
   </div>
   <p class="xh-boot-skip">Click to skip</p>
 </div>
@@ -99,11 +77,11 @@
 
 <div class="site">
   <header class="site-hd">
-    <a class="mark" href="index.html" aria-label="MYTRA home">MY<span>TRA</span></a>
-    <span class="tag">Personal Telemetry</span>
+    <a class="mark" href="/" aria-label="MYTRA V4 home">MY<span>TRA</span> V4</a>
+    <span class="tag">Chemistry calculator</span>
     <span class="sp"></span>
-    <span class="st on"><i></i>System online</span>
-    <a class="btn btn-p btn-sm" href="unavailable.html" data-facade-enter>Open app</a>
+    <span class="st on"><i></i>Works offline</span>
+    <a class="btn btn-p btn-sm" href="app/">Open calculator</a>
   </header>
 
   <main id="content">
@@ -120,44 +98,37 @@
       <div class="xh-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
       <div class="xh-hud" aria-hidden="true">
         <div class="xh-hud-l">
-          <span><i class="pit"></i>MYT-01 <b>//</b> Live</span>
-          <span>Personal telemetry <b>//</b> v1.0</span>
-        </div>
-        <div class="xh-hud-r">
-          <div class="xh-pw">
-            <div class="xh-pw-hd"><span>Telemetry <b>//</b> Sample</span><span>Session <span class="num" id="xh-sess">00:00.000</span></span></div>
-            <canvas id="xh-trace" width="240" height="46"></canvas>
-            <div class="xh-pw-ft"><span><i class="c1"></i>Focus <span class="num" id="xh-f">--</span></span><span><i class="c2"></i>Energy <span class="num" id="xh-e">--</span></span><span><span class="num" id="xh-fps">60</span> fps</span></div>
-          </div>
+          <span><i class="pit"></i>MYT-04 <b>//</b> Live</span>
+          <span>Chemistry calculator <b>//</b> v4.0</span>
         </div>
       </div>
       <div class="xh-ret" aria-hidden="true"><span id="xh-ret-l"></span></div>
 
       <div class="xh-in">
         <div class="xh-col">
-          <p class="xh-kick xh-rv">MYTRA is for those who</p>
-          <h1 id="hero-title"><span class="ln"><span>Intend to</span></span> <span class="ln"><span><span class="o">be</span> <span class="great" id="xh-great">great.</span></span></span></h1>
-          <p class="xh-who xh-rv" aria-hidden="true"><span id="xh-pre">For the</span> <b id="xh-word">ATHLETE</b> <span class="l" id="xh-line">recovery, sleep and training load, read together.</span></p>
-          <p class="sr">Built for athletes, founders, students, creators and engineers.</p>
-          <p class="xh-lead xh-rv">MYTRA turns your sleep, focus, energy and habits into a live read-out of how you perform, measured against your own baseline, not a population average.</p>
+          <p class="xh-kick xh-rv">The calculator that already knows</p>
+          <h1 id="hero-title"><span class="ln"><span><span class="o">Just</span> type</span></span> <span class="ln"><span><span class="great" id="xh-great">chemistry.</span></span></span></h1>
+          <p class="xh-who xh-rv" aria-hidden="true"><span id="xh-pre">Ready for</span> <b id="xh-word">MOLES</b> <span class="l" id="xh-line">36 g H₂O to mol → 1.998 mol</span></p>
+          <p class="sr">Ready for moles, reactions, solutions, graphs and units.</p>
+          <p class="xh-lead xh-rv">Type chemistry the way you write it on paper. MYTRA V4 knows every element, balances equations, keeps your <strong>significant figures</strong> right and shows the working, one step at a time.</p>
           <div class="xh-cta xh-rv">
-            <a class="xh-go" href="unavailable.html" data-facade-enter><span id="xh-go-t">I want to be great</span><i aria-hidden="true">→</i></a>
-            <a class="xh-alt" href="app/index.html?demo=1">See it in action</a>
+            <a class="xh-go" href="app/"><span id="xh-go-t">Open the calculator</span><i aria-hidden="true">→</i></a>
+            <a class="xh-alt" href="#features">See what it can do</a>
           </div>
-          <p class="xh-fine xh-rv">Free · Private · No ads · Your data stays yours</p>
+          <p class="xh-fine xh-rv">Free · Private · Works offline · No sign-up</p>
         </div>
 
-        <aside class="xh-side xh-rv" aria-label="Who MYTRA is for">
+        <aside class="xh-side xh-rv" aria-label="What MYTRA V4 can do">
           <div class="xh-tower">
-            <div class="xh-tower-hd"><span class="lbl">Built for</span></div>
+            <div class="xh-tower-hd"><span class="lbl">Knows about</span></div>
             <ol class="xh-idx">
-              <li><button type="button" data-i="0" aria-pressed="true"><span class="p">01</span><span class="k">ATH</span><span class="nm">Athletes</span></button></li>
-              <li><button type="button" data-i="1" aria-pressed="false"><span class="p">02</span><span class="k">FDR</span><span class="nm">Founders</span></button></li>
-              <li><button type="button" data-i="2" aria-pressed="false"><span class="p">03</span><span class="k">STU</span><span class="nm">Students</span></button></li>
-              <li><button type="button" data-i="3" aria-pressed="false"><span class="p">04</span><span class="k">CRE</span><span class="nm">Creators</span></button></li>
-              <li><button type="button" data-i="4" aria-pressed="false"><span class="p">05</span><span class="k">ENG</span><span class="nm">Engineers</span></button></li>
+              <li><button type="button" data-i="0" aria-pressed="true"><span class="p">01</span><span class="k">MOL</span><span class="nm">Moles</span></button></li>
+              <li><button type="button" data-i="1" aria-pressed="false"><span class="p">02</span><span class="k">RXN</span><span class="nm">Reactions</span></button></li>
+              <li><button type="button" data-i="2" aria-pressed="false"><span class="p">03</span><span class="k">SOL</span><span class="nm">Solutions</span></button></li>
+              <li><button type="button" data-i="3" aria-pressed="false"><span class="p">04</span><span class="k">GRF</span><span class="nm">Graphs</span></button></li>
+              <li><button type="button" data-i="4" aria-pressed="false"><span class="p">05</span><span class="k">UNI</span><span class="nm">Units</span></button></li>
             </ol>
-            <div class="xh-fl" aria-hidden="true"><span class="k">YOU</span><span>Your baseline</span></div>
+            <div class="xh-fl" aria-hidden="true"><span class="k">H₂O</span><span>Just type it</span></div>
           </div>
           <div class="xh-clock" aria-hidden="true">
             <span class="lbl">Time left today</span>
@@ -167,61 +138,70 @@
       </div>
     </section>
 
-    <ol class="loop" aria-label="How MYTRA works" style="margin-top:56px">
-      <li>Observe</li><li>Log</li><li>Analyse</li>
-      <li>Experiment</li><li>Adapt</li><li>Repeat</li>
+    <ol class="loop" aria-label="How MYTRA V4 works" style="margin-top:56px">
+      <li>Type</li><li>Read</li><li>Check</li>
+      <li>Explain</li><li>Graph</li><li>Share</li>
     </ol>
 
     <section class="lsec" aria-label="Philosophy">
-      <blockquote class="quote"><p>You are the engineer. Your life is the system.<br>MYTRA is the telemetry.</p></blockquote>
+      <blockquote class="quote"><p>You do the chemistry. MYTRA V4 does the arithmetic,<br>and shows its working.</p></blockquote>
     </section>
 
-    <section class="lsec" aria-labelledby="h-instr">
-      <h2 id="h-instr">Instrumentation, not judgement</h2>
-      <p class="sub">MYTRA reports against <em>your</em> baseline — not a population average, not an arbitrary target. Every number is a reading, not a verdict.</p>
+    <section class="lsec" id="features" aria-labelledby="h-chem">
+      <h2 id="h-chem">Chemistry, not just numbers</h2>
+      <p class="sub">MYTRA V4 reads what you type the way your teacher would: formulas, units and significant figures included. Each row can use the rows above it, so a whole problem fits on one sheet.</p>
       <div class="fgrid">
         <article>
-          <h3>Mission control</h3>
-          <p>Energy, focus, sleep and routine on one panel, with a 24-hour timeline of everything you logged today.</p>
+          <h3>Knows every element</h3>
+          <p>Molar masses for all 118 elements, a periodic table one tap away, and constants such as R and Avogadro's number built in.</p>
         </article>
         <article>
-          <h3>Focus engine</h3>
-          <p>Free-running sessions or Pomodoro cycles that switch phase on their own and record the time for you.</p>
+          <h3>Significant figures, done right</h3>
+          <p>Answers come out to the precision your data supports, and the app tells you which number set the limit.</p>
         </article>
         <article>
-          <h3>Intelligence engine</h3>
-          <p>Patterns found in your own history, each shown with its sample size and how much confidence it deserves.</p>
+          <h3>Shows its working</h3>
+          <p>Press Explain under any answer to see each step: the molar mass it used, the units that cancelled, and why.</p>
+        </article>
+        <article>
+          <h3>Balances equations</h3>
+          <p>Write the reaction with an arrow and get it balanced, ready for mole ratios and limiting reagents.</p>
+        </article>
+        <article>
+          <h3>Graphs and sliders</h3>
+          <p>Anything with an x is drawn at once. Free letters become sliders, so you can watch a titration curve or a rate change.</p>
+        </article>
+        <article>
+          <h3>Units that check themselves</h3>
+          <p>Mix g, mL, atm and °C freely. MYTRA V4 converts them, warns when units don't fit, and reads °C as a temperature, not a difference.</p>
         </article>
       </div>
     </section>
 
     <section class="lsec" aria-labelledby="h-data">
-      <h2 id="h-data">Your data belongs to you</h2>
-      <p class="sub">No advertising, no data sale, no third-party analytics. Export everything as JSON at any time, or delete all of it in one step.</p>
+      <h2 id="h-data">Your work stays yours</h2>
+      <p class="sub">No account, no ads, no tracking. Your sheets are saved in your own browser, a share link carries the whole sheet inside it, and once loaded the calculator keeps working without the internet.</p>
       <div class="warnbox" style="max-width:70ch">
-        <span class="lbl">Not medical software</span>
-        <p>MYTRA supports self-reflection and behaviour change. It does not diagnose, treat or manage any medical or mental-health condition, and it can make mistakes. If you are concerned about your health, consult a qualified physician.</p>
+        <span class="lbl">Check your work</span>
+        <p>MYTRA V4 helps you calculate and learn, and it can make mistakes. For marked work, or anything to do with lab safety, check the numbers yourself and follow your teacher's method.</p>
       </div>
       <div class="cta" style="margin-top:30px">
-        <a class="btn btn-p" href="unavailable.html" data-facade-enter>Enter MYTRA &nbsp;→</a>
-        <a class="btn" href="app/index.html?demo=1">Try the demo</a>
+        <a class="btn btn-p" href="app/">Open the calculator &nbsp;→</a>
+        <a class="btn" href="#hero">Back to top</a>
       </div>
     </section>
   </main>
 
   <footer class="site-ft">
     <nav aria-label="Footer">
-      <a href="index.html">Home</a>
-      <a href="unavailable.html" data-facade-enter>Open app</a>
-      <a href="app/index.html?demo=1">Demo</a>
+      <a href="/">Home</a>
+      <a href="app/">Calculator</a>
+      <a href="#features">Features</a>
     </nav>
-    <p class="lbl lbl-dim">MYTRA // Human performance system · v1.0.0</p>
-    <p class="hint">Not medical software. In a crisis, contact your local emergency number.</p>
+    <p class="lbl lbl-dim">MYTRA V4 // Chemistry calculator · v4.0.0</p>
+    <p class="hint">Free. Works offline. Your sheets stay on your device.</p>
   </footer>
 </div>
 
-<script src="assets/js/site/landing.js" defer></script>
-<script src="assets/js/site/hero.js" defer></script>
-<script src="assets/js/site/facade.js" defer></script>
 </body>
 </html>
